@@ -44,18 +44,7 @@ Focus: Element selection, event listeners, dynamic updates
 
 ---
 
-### 3️⃣ My 4th CSS Project
-[![Repo](https://img.shields.io/badge/Repo-View-blue?style=flat-square)](https://github.com/vinnygonzalez-collab/My-4th-CSS-Lesson)
-
-```text
-Layout and styling practice project
-Built with: HTML | CSS
-Focus: Typography, spacing, visual hierarchy, responsive design
-```
-
----
-
-### 4️⃣ OnlineBankIdea
+### 3️⃣ OnlineBankIdea
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-View-brightgreen?style=flat-square)](https://chachingbank.netlify.app/)
 [![Repo](https://img.shields.io/badge/Repo-View-blue?style=flat-square)](https://github.com/vinnygonzalez-collab/OnlineBankIdea)
 
@@ -67,7 +56,7 @@ Focus: UI/UX design, animations, professional layout
 
 ---
 
-### 5️⃣ The FIRE Calculator
+### 4️⃣ The FIRE Calculator
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-View-brightgreen?style=flat-square)](https://firecaluculator.netlify.app/)
 [![Repo](https://img.shields.io/badge/Repo-View-blue?style=flat-square)](https://github.com/vinnygonzalez-collab/The-Fire-Calculator)
 
@@ -85,7 +74,7 @@ Focus: Financial modeling, practical applications, user interface
 Frontend Development
 ├── HTML5 Semantic Markup
 ├── CSS3 (Flexbox, Grid, Animations)
-├── JavaScript (DOM, Events, Logic)
+├── JavaScript (DOM, Events, Logic, ReactJS)
 └── Responsive Design
 
 Design & UX
